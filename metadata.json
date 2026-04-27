@@ -1,0 +1,6 @@
+{
+  "name": "餐品订单统计助手",
+  "description": "快速统计并分类整理餐饮预订数据，支持直接从 Excel/表格 粘贴数据，一键生成分类统计结果。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
